@@ -4,9 +4,9 @@ juego de aventura de os xmen.
 
 cosas por hacer.
 1-persoanjes con sus movimientos.
-  jean grey
-  ororo
-  cyclops
+  jean grey -
+  ororo -
+  cyclops -
   logan
   magneto
   jubilie
@@ -14,6 +14,7 @@ cosas por hacer.
   mistique
   avalancha
   sapo
+  gambito -
 
 paginas de la jugal¿bilidad:
   inicio
